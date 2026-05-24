@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jerez de la Frontera - Cuna del Vino y el Motor</title>
+    <style>
+        /* --- ESTILOS GENERALES Y PALETA DE COLORES --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background-color: #fdfbf7; /* Blanco Albariza */
+        }
+
+        a {
+            color: #800020; /* Rojo Borgoña / Vino */
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #b3002d;
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- CABECERA (HERO SECTION) --- */
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://wwv.sherry.wine/media/images/Bodegas_Fundador_Brandy_de_Jerez__22.width-1600.jpg') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+            padding: 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+
+        .hero-content p {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            font-style: italic;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+
+        .author-badge {
+            background-color: rgba(128, 0, 32, 0.85); /* Fondo vino translúcido */
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            display: inline-block;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- SECCIONES PRINCIPALES --- */
+        section {
+            padding: 60px 0;
+        }
+
+        /* Sección Vino (Fondo claro alterno) */
+        #vino {
+            background-color: #ffffff;
+        }
+
+        /* Sección Moto (Fondo albariza sutil) */
+        #motogp {
+            background-color: #f7f4ed;
+        }
+
+        /* Estructura de Filas de Contenido */
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .col-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .col-img {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .col-img img {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            object-fit: cover;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            color: #800020; /* Detalle color vino */
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 60px;
+            height: 4px;
+            background-color: #800020;
+            border-radius: 2px;
+        }
+
+        .row p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .btn-link {
+            display: inline-block;
+            background-color: #800020;
+            color: #ffffff !important;
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-weight: normal;
+            margin-top: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .btn-link:hover {
+            background-color: #590016;
+            text-decoration: none;
+        }
+
+        /* --- PIE DE PÁGINA (FOOTER) --- */
+        footer {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.95rem;
+            border-top: 5px solid #800020;
+        }
+
+        footer p {
+            margin-bottom: 5px;
+        }
+
+        footer .credits {
+            color: #bdc3c7;
+        }
+
+        footer .highlight-author {
+            color: #ff3366;
+            font-weight: bold;
+        }
+
+        /* --- RESPONSIVE / ADAPTACIÓN MÓVIL --- */
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            .hero-content p {
+                font-size: 1.1rem;
+            }
+            .row {
+                flex-direction: column;
+            }
+            h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="hero-content">
+            <h1>Jerez de la Frontera</h1>
+            <p>Donde la tradición del vino abraza la pasión del motor</p>
+            <div class="author-badge">Presentado por Francisco Carrasco Pérez</div>
+        </div>
+    </header>
+
+    <section id="vino">
+        <div class="container">
+            <div class="row">
+                <div class="col-text">
+                    <h2>El Alma Líquida: Vinos Únicos</h2>
+                    <p>El Marco de Jerez da vida a uno de los vinos más singulares y reconocidos del planeta. Protegidos por su propia Denominación de Origen, los caldos jerezanos deben su carácter a la tierra blanca de albariza y al tradicional sistema de criaderas y soleras.</p>
+                    <p>Desde la frescura punzante de un Fino o una Manzanilla, pasando por la elegante complejidad de un Amontillado u Oloroso, hasta llegar al elixir dulce que es el Pedro Ximénez. Recorrer sus bodegas catedralicias es adentrarse en la historia viva de Andalucía.</p>
+                    <a href="https://www.sherry.wine/" target="_blank" class="btn-link">Descubre el Consejo Regulador del Sherry</a>
+                </div>
+                <div class="col-img">
+                    <img src="https://wwv.sherry.wine/media/images/Bodegas_Fundador_Brandy_de_Jerez__22.width-1600.jpg" alt="Interior de una bodega tradicional en Jerez con botas de vino de madera">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="motogp">
+        <div class="container">
+            <div class="row" style="flex-direction: row-reverse;">
+                <div class="col-text">
+                    <h2>Catedral de la Velocidad: MotoGP</h2>
+                    <p>Jerez no solo vive del arte y la calma de sus bodegas; la ciudad también vibra con el rugido de los motores. El Circuito de Jerez-Ángel Nieto es mundialmente conocido por albergar el Gran Premio de España de Motociclismo, una de las citas más icónicas y multitudinarias del mundial de MotoGP.</p>
+                    <p>Pilotos de leyenda han consagrado su gloria sobre este asfalto técnico, rodeados de una afición única que convierte cada primavera la provincia de Cádiz en la indiscutible capital mundial de las dos ruedas.</p>
+                    <a href="https://www.circuitodejerez.com/" target="_blank" class="btn-link">Sitio Oficial del Circuito de Jerez</a>
+                </div>
+                <div class="col-img">
+                    <img src="https://cloud.mireservaonline.es/fotosServicios/1/2/0/knohqqlompllliimlqjjmmnjwrlojhlippq_3.jpg" alt="Vistas históricas y monumentales de Jerez de la Frontera">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Descubre Jerez de la Frontera. Todos los derechos reservados.</p>
+            <p class="credits">Página web de presentación diseñada y desarrollada por: <span class="highlight-author">Francisco Carrasco Pérez</span>.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
